@@ -10,7 +10,7 @@ Chapters:
 1. hello_world
 2. variables_and_datatypes
 3. cin
-4. if_else
+4. conditions_if_else
 5. while_loops
 6. for_loops
 7. funcs

@@ -2,7 +2,7 @@
 
 Now that you know how to print text, let's learn how to **store information** using variables and how to organize our code using a **Header file**!
 
-## 💻 The Code
+## The Code
 
 ### 1. The Header File (`header.h`)
 ```cpp
@@ -59,12 +59,8 @@ Think of a **variable** like a labeled storage box in your computer's memory. Wh
 
 ## ▶️ How to Run This Code
 
-Open your terminal and compile your `Source.cpp` file:
 
-```bash
-g++ Source.cpp -o variables
-./variables
-```
+Click the play button on the top-right corner of the github codespaces
 
 **Expected Output:**
 ```text

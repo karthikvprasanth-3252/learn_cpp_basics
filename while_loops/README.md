@@ -1,8 +1,8 @@
-# `while` Loops & User Input 🔄
+# `while` Loops & User Input
 
 In this chapter, you will learn how to take keyboard input using `cin` and repeat a block of code using a **`while` loop** until a condition is met.
 
-## 💻 Code (`while_loop.cpp`)
+## Code (`while_loop.cpp`)
 
 ```cpp
 #include "header.h"
@@ -35,7 +35,7 @@ int main() {
 
 ▶️ Run the Code
 
-If you are using github then click the play button on the top (the one without the bug in it)
+If you are using github then click the play button on the top (the one without the bug in it on the top-right)
 
 🎯 Practice Challenge
 

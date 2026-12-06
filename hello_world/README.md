@@ -9,7 +9,7 @@ Welcome to your very first C++ program! Before building complex apps or games, e
 =======
 Welcome to your very first C++ program! Before building complex apps or games, every programmer starts by making the computer say **"Hello World"**.
 
-## 💻 The Code (`hello_world.cpp`)
+## The Code (`hello_world.cpp`)
 
 #include <iostream>
 
@@ -51,19 +51,8 @@ Let's break this line into four small pieces:
 
 <<<<<<< HEAD
 ## How to Run This Code
-=======
-## ▶️ How to Run This Code
->>>>>>> 5322fab (	modified:   hello_world/README.md)
 
-Open your terminal in the main repository folder and run these two commands:
-
-```bash
-g++ hello_world/hello_world.cpp -o hello
-./hello
-```
-* **`g++ ... -o hello`**: Translates your human-readable C++ code into a machine program named `hello`.
-* **`./hello`**: Runs your newly created program!
-
+Click the play button on the top-right corner of the github codespaces
 ---
 
 ## 🎯 Practice Challenge
