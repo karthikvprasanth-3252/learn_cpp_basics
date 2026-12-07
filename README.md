@@ -6,6 +6,10 @@ Have you ever tried any type of coding, watched or read a tutorial understood ev
 
 If you have any doubts, contact me in my Gmail account - karthikvprasanth@gmail.com
 
+Also if you are totally new in cpp then check out the youtube tutorial coming soon and the creating_environment file.
+
+Important: In some chapter folders you can see a file that is in text(not readme.md another one is there). Do not change any thing in that file. There is also a file called .vscode do not change anything in that also. Happy Coding!
+
 Chapters:
 1. hello_world
 2. variables_and_datatypes

@@ -1,0 +1,64 @@
+# How to Set Up and Run C++ (Codespaces & Windows) 🚀
+
+Follow these simple steps to run your C++ programs in your browser with GitHub Codespaces, or set up C++ directly on your Windows PC!
+
+---
+
+## Option A: Run in Your Browser with GitHub Codespaces (Easiest)
+
+### Step 1: Open Your Codespace
+1. On the main page of this GitHub repository, click the green **`<> Code`** button near the top right.
+2. Click the **`Codespaces`** tab.
+3. Click **`Create codespace on main`** (or open your existing Codespace).
+4. Wait a few seconds for the browser editor to finish loading.
+
+### Step 2: Install the C++ Extension (First Time Only)
+Before you can run any C++ file with a single click, you need to install the official C++ extension:
+1. Look at the vertical icon bar on the far-left side of the screen and click the **Extensions** icon (it looks like **4 little squares**, with one square popping out—or press `Ctrl + Shift + X`).
+2. In the search bar at the top left, type: **`C/C++ Extension Pack`**
+3. Find **`C/C++ Extension Pack` by Microsoft** and click the green/blue **`Install`** button.
+4. Wait until it finishes installing. *(If a button says **Reload Window**, click it.)*
+
+### Step 3: Open a Lesson and Click the Play (Start) Button
+1. In the left sidebar (**Explorer** icon, the two pages at the top left), click on a lesson folder (like `hello_world`) and click the `.cpp` file inside it.
+2. Look at the **very top-right corner** of the code editor window.
+3. You will see a small **Play (▶️)** button (it looks like a triangle pointing right, sometimes with a tiny bug or dropdown arrow next to it).
+4. Click that **Play (▶️)** button to build and run your code!
+   * *(If a small bar pops up at the top asking you to select a compiler, pick **`g++ - Build and debug active file`**.)*
+
+### Step 4: Switch from "Debug Console" to "Terminal" (Important!)
+When you click the Play button, a panel opens at the bottom of your screen. Sometimes it opens on the **Debug Console** tab instead of the **Terminal** tab—and if your program asks you to type something (like `cin >> name`), you **must** be in the **Terminal** tab to type!
+
+1. Look at the tabs across the top of the bottom panel (`Problems`, `Output`, `Debug Console`, `Terminal`, `Ports`).
+2. Click directly on **`Terminal`**.
+3. **Can't see the `Terminal` tab?** Look for the **three dots (`...`)** on the right side of those bottom panel tabs, click **`...`**, and select **`Terminal`** from the dropdown list.
+4. Click inside the black area of the **Terminal** so your cursor appears, type your answer, and press **Enter**!
+
+---
+
+## Option B: Best C++ Apps for Windows PCs 💻
+
+If you prefer coding offline on your **Windows computer** instead of using GitHub Codespaces, here are the two best free apps you can install:
+
+### 1. Visual Studio Code (VS Code) — Lightweight & Fast
+VS Code is the exact same editor you see inside GitHub Codespaces, so everything looks and works the same way!
+* **What to install:**
+  1. Download and install **Visual Studio Code for Windows**.
+  2. Open VS Code, go to **Extensions** (`Ctrl + Shift + X`), and install **`C/C++ Extension Pack` by Microsoft**.
+  3. Install a C++ compiler for Windows such as **MSYS2 (MinGW-w64 `g++`)** and add it to your Windows PATH so the **Play (▶️)** button can compile your code.
+* **Best for:** Fast startup, lower storage space, and matching the Codespaces layout.
+
+### 2. Visual Studio 2022 Community — All-in-One Windows App
+*(Note: Even though the names sound similar, **Visual Studio** and **Visual Studio Code** are two different apps!)*
+* **What to install:**
+  1. Download **Visual Studio Community** (the free version for students and individual developers).
+  2. During installation, check the box that says **"Desktop development with C++"** and click **Install**.
+* **Why beginners like it:** You do **not** need to install any separate extensions or compilers—everything comes built in! To run your code, just click the green **Local Windows Debugger (▶️)** button at the top toolbar (or press **`F5`** / **`Ctrl + F5`**).
+* **Best for:** Zero extra setup on Windows (just keep in mind it is a larger download, around 7–10 GB).
+
+---
+
+## 💡 Quick Checklist Whenever Code Won't Run
+* **Saved your file?** Look for a white dot next to your file name at the top. Press **`Ctrl + S`** to save before clicking Play.
+* **Can't type your answer in Codespaces/VS Code?** Check the bottom panel and switch from **Debug Console** to the **`Terminal`** tab (click the **`...` three dots** if `Terminal` is hidden).
+* **Finished practicing in Codespaces?** Go back to GitHub (`github.com`), click the **`...`** next to your Codespace, and click **Stop codespace** so you save your free monthly hours!
