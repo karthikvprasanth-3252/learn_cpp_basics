@@ -18,3 +18,8 @@ Chapters:
 5. while_loops
 6. for_loops
 7. funcs
+
+Instructor - Karthik .V. Prasanth
+Gmail - karthikvprasanth@gmail.com
+<img width="413" height="395" alt="Screenshot 2026-10-14 203315" src="https://github.com/user-attachments/assets/13f18546-2664-4830-85c1-f41bcac0ab38" />
+
