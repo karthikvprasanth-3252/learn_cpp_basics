@@ -8,7 +8,7 @@ If you have any doubts, contact me in my Gmail account - karthikvprasanth@gmail.
 
 Also if you are totally new in cpp then check out the youtube tutorial coming soon and the start.txt file.
 
-Important: In some chapter folders you can see a file that is in text(not readme.md another one is there). Do not change any thing in that file. There is also a file called .vscode do not change anything in that also. Happy Coding!
+Important: In some chapter folders you can see a file that is in text(not readme.md another one is there). Do not change any thing in that file. There is also a folder called .vscode and some files called .gitgnore and LICENSE just don't change anything in that, It's just some source files. Happy Coding! :)
 
 Chapters:
 1. hello_world
